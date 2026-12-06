@@ -2,13 +2,24 @@
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:gravity="center"
-    android:orientation="vertical">
+    android:orientation="vertical"
+    android:gravity="center">
 
+    <!-- Logo -->
     <TextView
+        android:id="@+id/logo_text"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Bienvenue dans Moneliia"
-        android:textSize="24sp" />
+        android:text="🔷 Moneliia"
+        android:textSize="36sp"
+        android:textStyle="bold" />
+
+    <!-- Button -->
+    <Button
+        android:id="@+id/button_access_vigie"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Accéder à la Vigie"
+        android:layout_marginTop="24dp" />
 
 </LinearLayout>
